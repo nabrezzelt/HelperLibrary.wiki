@@ -7,7 +7,7 @@ If no instance name is given a default name will be picked.
 If you want to add a second instance, you have to choose a other name e. g. `auth` and pass this as argument to `CreateInstance();`
 
 # Connect to database
-To open a connection to a database you have to selecet the curret instance. After this you must have to set the login credentials recording you database setup and call the `Connect();?  method.
+To open a connection to a database you have to selecet the curret instance. After this you must have to set the login credentials recording you database setup and call the `Connect();`  method.
 
 ### Example:
 Create a first instance for default DB-Connection:
