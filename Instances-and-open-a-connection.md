@@ -29,3 +29,7 @@ _dbManagerAuth.SetConnectionString("localhost", "root", "moritz12", "test-auth")
 _dbManagerAuth.Connect();
 _dbManagerAuth.SQLQueryExecuted += OnSQLQueryExecuted;
 ```
+
+# Test a connection
+To test a connection and check if e. g. the login credentials are valid you can use the `MySQLDatabaseManager.TestDatabaseConnection()` by giving host, username, password and databasename.
+The mehtod will return true if the connection was successful otherwise false.
